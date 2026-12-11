@@ -2,7 +2,7 @@ name: Show latest tweet
 
 on:
   push:
-#     branches: [ master ]
+     branches: [ none ] #[ master ]
 #   schedule:
 #     - cron: '0 * * * *'
       
